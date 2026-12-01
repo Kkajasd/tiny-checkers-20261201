@@ -1,6 +1,7 @@
 import json,os,urllib.request as r
 U=os.environ["MAKEFUN_ENV_URL"]
-M,V,N=100000,275,18000
+M,V,N=100000,275,12000
+# N fixed: clock-safe
 E,O=0x0F0F0F0F,0xF0F0F0F0
 PM=[ord(c)-48 for c in"/848000/155247736::7;>>:?@@@000/"]
 PK=[ord(c)-58 for c in"4:=7:@=7:@C=@FC==CF@=C@:7=@:7=:4"]
